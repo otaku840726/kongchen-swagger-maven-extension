@@ -9,7 +9,8 @@
     <version>1.0.0</version>
 
     <properties>
-        <maven.compiler.source>1.8</maven.compiler.source> <maven.compiler.target>1.8</maven.compiler.target>
+        <maven.compiler.source>1.8</maven.compiler.source>
+        <maven.compiler.target>1.8</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <swagger-maven-plugin.version>3.1.8</swagger-maven-plugin.version>
     </properties>
@@ -25,7 +26,8 @@
         <dependency>
             <groupId>org.springframework</groupId>
             <artifactId>spring-webmvc</artifactId>
-            <version>5.3.30</version> <scope>provided</scope>
+            <version>5.3.30</version>
+            <scope>provided</scope>
         </dependency>
 
         <dependency>

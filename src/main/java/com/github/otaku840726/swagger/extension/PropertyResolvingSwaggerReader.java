@@ -1,3 +1,5 @@
+package com.github.otaku840726.swagger.extension;
+
 import com.github.kongchen.swagger.docgen.GenerateException;
 import com.github.kongchen.swagger.docgen.reader.ClassSwaggerReader;
 import com.github.kongchen.swagger.docgen.reader.SpringMvcApiReader;
@@ -24,7 +26,7 @@ import java.util.regex.Pattern;
  */
 public class PropertyResolvingSwaggerReader extends SpringMvcApiReader implements ClassSwaggerReader {
 
-    private final Pattern variablePattern = Pattern.compile("\\\\$\\\\{([\\\\w.-_]+)}");
+    private final Pattern variablePattern = Pattern.compile("\\$\\{([\\w.-_]+)}");
 
     public PropertyResolvingSwaggerReader(Swagger swagger, Log log) {
         super(swagger, log);

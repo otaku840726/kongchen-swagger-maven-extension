@@ -33,7 +33,7 @@ Add this to your project `pom.xml`:
     <dependencies>
         <dependency>
             <groupId>com.github.otaku840726</groupId>
-            <artifactId>swagger-maven-extension</artifactId>
+            <artifactId>kongchen-swagger-maven-extension</artifactId>
             <version>TAG_VERSION</version>
         </dependency>
     </dependencies>
